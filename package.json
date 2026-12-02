@@ -1,0 +1,10 @@
+{
+  "name": "individual-stock-analyzer",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node server.js",
+    "static": "python -m http.server 5173 --bind 127.0.0.1"
+  }
+}

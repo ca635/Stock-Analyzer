@@ -1,0 +1,19 @@
+# secrets: never commit real keys
+.env
+
+# dependencies and build output
+node_modules/
+dist/
+
+# local cache written by the server (API responses, peer data)
+tmp/
+
+# older copy of the app and local tool folders
+Stock Analyzer/
+.agents/
+.codex/
+
+# working notes and OS files
+Stock_Analyzer_Rebuild_Prompt.pdf
+.DS_Store
+Thumbs.db
